@@ -2,3 +2,5 @@ Goldcrest
 KingFisher
 Blue Tit
 BkaclBird
+Emperor Penguin
+Albatross
