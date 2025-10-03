@@ -10,3 +10,7 @@ Razorbill
 Great Northern Diver 
 Puffin
 Gannet
+Kestrel
+White Tailed Sea Eagle
+Peririne Falcon
+Red Kite
