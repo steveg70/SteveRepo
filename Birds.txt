@@ -5,3 +5,8 @@ Blue Tit
 Blackbird
 Swan
 Bullfinch
+Guillemot
+Razorbill
+Great Northern Diver 
+Puffin
+Gannet
