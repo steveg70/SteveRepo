@@ -1,16 +1,6 @@
-Goldcrest
-Kingfisher
-Great Tit
-Blue Tit
-Blackbird
-Swan
-Bullfinch
+
 Guillemot
 Razorbill
 Great Northern Diver 
 Puffin
 Gannet
-Kestrel
-White Tailed Sea Eagle
-Peririne Falcon
-Red Kite
